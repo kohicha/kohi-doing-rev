@@ -14,20 +14,20 @@ Congrats! You actually did it!
 Wrong key dude. Keep trying!(no cheating .)
 <SNIP>
 ```
-!(alt text)[1.png]
+![alt text](1.png)
 
 # Patching the binary
 
 Open the binary in binary ninja and find the `btn_clicked()` function
 
-!(alt text)[2.png]
+![alt text](2.png)
 
 Change the view to disassambly, then flip the je to jne
 
-!(alt text)[3.png]
+![alt text](3.png)
 
-!(alt text)[4.png]
+![alt text](4.png)
 
 save the file, then run the binary again and input any key.
 
-!(alt text)[5.png]
+![alt text](5.png)
